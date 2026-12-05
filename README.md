@@ -170,6 +170,7 @@
 - [thirdweb](https://thirdweb.com/explore/smart-wallet)
 - [TrueWallet](https://github.com/TrueWallet/contracts)
 - [ZeroDev (Kernel)](https://github.com/zerodevapp/kernel)
+- - [ERC-4337 AI Agent Wallet Guardrails](https://github.com/fonecc/erc4337-agent-wallet-guardrails)
 
 ### Bundlers
 
