@@ -261,6 +261,7 @@ Projects using Account Abstraction (or variations of AA) in alphabetical order.
 - [Timeless](https://timelesswallet.xyz)
 - [Unipass](https://www.unipass.id/)
 - [WalletKit](https://walletkit.com)
+- [Wintr](https://www.wintrvault.com) - Two-key smart account vault: an ECDSA key plus a post-quantum one-time key (ERC-8553), with a delay on big moves
 - [ZeroDev](http://zerodev.app/)
 - [zkSync](https://zksync.io/)
 
