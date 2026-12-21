@@ -148,6 +148,7 @@
 - [pimlico/permissionless.js](https://docs.pimlico.io/permissionless)
 - [shakesco/userop.js](https://github.com/shakesco/shakesco-userop)
 - [shakesco/automation.js](https://www.npmjs.com/package/@shakesco/automation)
+- [TxGuard](https://github.com/idioma/txguard) - Open-source pre-sign transaction simulation and ERC-4337 UserOperation / PackedUserOperation security firewall for autonomous agents (EVM + Solana, HTTP/MCP/A2A).
 
 ### Smart Contracts (EVM)
 
